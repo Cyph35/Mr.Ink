@@ -1,0 +1,4 @@
+# Local host link folders: never publish (netlify.toml holds a local disk path).
+.netlify/
+.vercel/
+.env*
